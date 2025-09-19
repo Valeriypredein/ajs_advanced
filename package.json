@@ -1,0 +1,26 @@
+{
+  "name": "advanced",
+  "version": "1.0.0",
+  "description": "**Важно**: каждая задача выполняется в виде отдельного проекта с собственным GitHub репозиторием.",
+  "homepage": "https://github.com/Valeriypredein/ajs_advanced#readme",
+  "bugs": {
+    "url": "https://github.com/Valeriypredein/ajs_advanced/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Valeriypredein/ajs_advanced.git"
+  },
+  "license": "ISC",
+  "author": "ValeriyPredein",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.28.3",
+    "@babel/core": "^7.28.4",
+    "@babel/preset-env": "^7.28.3",
+    "jest": "^30.1.3"
+  }
+}
